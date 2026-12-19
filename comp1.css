@@ -1,0 +1,397 @@
+/* Контейнер-оболочка (дорожка свитча) */
+.theme-switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Скрываем дефолтный чекбокс, но сохраняем его доступность */
+.theme-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Стили для дорожки переключателя */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc; /* Цвет для светлой темы */
+  transition: 0.4s;
+  border-radius: 34px; /* Круглая форма дорожки */
+}
+
+/* Круглый бегунок внутри свитча */
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%; /* Круглая форма бегунка */
+}
+
+/* Стили при состоянии "checked" (переключено на темную тему) */
+input:checked + .slider {
+  background: #00f2ff;
+    color: transparent;; /* Цвет дорожки в темной теме (например, синий) */
+}
+
+/* Движение бегунка вправо при клике */
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
+#a{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+#a1{
+    margin-right: 200px;
+  color: transparent; /* Текст станет прозрачным */
+  background-image: linear-gradient(to right,#f807b9, #33ddff, #b200ca); /* Горизонтальный градиент (слева направо) */
+  background-clip: text; /* Обрезаем фон по форме текста */
+  -webkit-background-clip: text; /* Для поддержки WebKit (Chrome, Safari) */
+  font-size: 50px;
+}
+#b{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#с{
+    display: flex;
+    align-items: flex-end;
+}
+#c1{
+     display: flex;
+     justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#c2{
+     display: flex;
+     justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#c3{
+     display: flex;
+     justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#c4{
+     display: flex;
+     justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#cc{
+    display: flex;
+    justify-content: space-around;
+}
+body{
+  background:  #0a0a0f;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #f8f8f8;
+}
+#a2{
+  height: 80px;
+  width: 150px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 23px;
+}
+#a2:hover{
+  border: none;
+  background-color: #000000;
+    background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#a3{
+  height: 80px;
+  width: 150px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 23px;
+}
+#a3:hover{
+  border: none;
+  background-color: #000000;
+    background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#a4{
+  height: 80px;
+  width: 170px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 23px;
+}
+#a4:hover{
+  border: none;
+  background-color: #000000;
+    background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#a5{
+  height: 80px;
+  width: 150px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 23px;
+}
+#a5:hover{
+  border: none;
+  background-color: #000000;
+    background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#a6{
+  height: 80px;
+  width: 150px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 23px;
+}
+#a6:hover{
+  border: none;
+  background-color: #000000;
+    background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#a7{
+  height: 80px;
+  width: 190px;
+  border: none;
+  background-color: #000000;
+  color: #fffdfd;
+  font-size: 25px;
+}
+#a7:hover{
+  border: none;
+  background-color: #000000;
+  background: #00f2ff;
+    
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+#d{
+  display: flex;
+  gap: 350px;
+  margin-top: 100px;
+  justify-content: center;
+}
+#dd{
+  display: flex;
+  gap: 50px;
+}
+#aa{
+  display: flex;
+  justify-content: space-around;
+  align-content: center;
+  margin-left: 100px;
+}
+#p2{
+  display: none;
+}
+#p3{
+  display: none;
+}
+#p4{
+  display: none;
+}
+#p5{
+  display: none;
+}
+#p6{
+  display: none;
+}
+#b2{
+  color: #00f2ff;
+  font-size: 55px;
+}
+#b1{
+  font-size: 35px;
+  margin: 0%;
+}
+.bi-telegram{
+color: #00f2ff;
+font-size: 50px;
+}
+#fr{
+  display: flex;
+  align-items: flex-start ;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+#l1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+#l2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+#l3{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+.bi-telephone{
+  color: #00f2ff;
+font-size: 50px;
+}
+.bi-clock{
+  color: #00f2ff;
+font-size: 50px;
+}
+.bi-geo-alt{
+  color: #00f2ff;
+font-size: 50px;
+}
+#c1{
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s;
+  height: 100%;
+  background-color: #12121a;
+}
+#c1:hover{
+  transform: translateY(-5px);
+  border-color: rgba(0,212,255,0.6);
+  box-shadow: 0 0 10px #000000;
+}
+#c2{
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s;
+  height: 100%;
+  background-color: #12121a;
+}
+#c2:hover{
+  transform: translateY(-5px);
+  border-color: rgba(0,212,255,0.6);
+  box-shadow: 0 0 10px #000000;
+}
+#c3{
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s;
+  height: 100%;
+  background-color: #12121a;
+}
+#c3:hover{
+  transform: translateY(-5px);
+  border-color: rgba(0,212,255,0.6);
+  box-shadow: 0 0 10px #000000;
+}
+#c4{
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.4s;
+  height: 100%;
+  background-color: #12121a;
+}
+#c4:hover{
+  transform: translateY(-5px);
+  border-color: rgba(0,212,255,0.6);
+  box-shadow: 0 0 10px #000000;
+}
+#w{
+  background-image: linear-gradient(to right, #33ddff, #b200ca);
+  height: 50px;
+  width: 200px;
+}
+.glow-line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent,#33ddff, #b200ca, transparent);
+    margin: 5%;
+}
+#e{
+  margin-left: 20% ;
+}
+#s{
+color: #ca00af;
+}
+#h3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#username{
+background-color: #12121a;
+color: #fffdfd;
+outline: none;
+}
+#username:focus {
+  border-color: #f807b9;     
+  box-shadow: 0 0 8px rgba(56, 178, 172, 0.4); 
+}
