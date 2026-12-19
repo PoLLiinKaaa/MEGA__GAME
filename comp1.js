@@ -113,3 +113,9 @@ $(document).ready(function(){
         }
     });
 });
+window.addEventListener('load', function() {
+    // Задержка на 3000 мс после полной загрузки страницы
+    setTimeout(function() {
+      document.getElementById('preloader').style.display = 'none';
+    }, 3000);
+  });
