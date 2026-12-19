@@ -397,5 +397,39 @@ outline: none;
 }
 .bi-envelope{
   color: #00f2ff;
-font-size: 50px;
+font-size: 30px;
+}
+#zz{
+  display: none;
+}
+@media (max-width: 1500px) {
+  #cc{
+    display: block;
+  }
+  #d{
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+@media (max-width: 1500px) {
+  #a{
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  #aa{display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;}
+}
+@media (max-width: 1500px) {
+  #zz{
+    display: block;
+  }
 }
