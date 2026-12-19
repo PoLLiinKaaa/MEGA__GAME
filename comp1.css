@@ -395,3 +395,7 @@ outline: none;
   border-color: #f807b9;     
   box-shadow: 0 0 8px rgba(56, 178, 172, 0.4); 
 }
+.bi-envelope{
+  color: #00f2ff;
+font-size: 50px;
+}
